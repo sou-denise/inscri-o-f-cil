@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
+import autoraAsset from "@/assets/autora.png.asset.json";
 import { Faq } from "@/components/faq";
 import { RegistrationCTA } from "@/components/registration-cta";
 import { FORM_QUESTIONS, FORM_URL } from "@/lib/registration";
@@ -328,11 +329,30 @@ function Process() {
 function About() {
   return (
     <section id="sobre" className="border-y border-border bg-card/60">
-      <div className="mx-auto grid max-w-6xl gap-12 px-6 py-20 lg:grid-cols-[0.8fr_1.2fr] lg:py-24">
-        <h2 className="font-display text-3xl leading-tight font-light tracking-tight text-foreground sm:text-4xl">
-          Sobre mim
-        </h2>
-        <div className="space-y-6 text-[1.02rem] leading-relaxed text-muted-foreground">
+      <div className="mx-auto grid max-w-6xl gap-12 px-6 py-20 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16 lg:py-24">
+        <div className="flex flex-col gap-9">
+          <h2 className="font-display text-3xl leading-tight font-light tracking-tight text-foreground sm:text-4xl">
+            Sobre mim
+          </h2>
+          <figure className="relative max-w-[19rem]">
+            <span
+              className="absolute -top-3 -left-3 -z-10 h-full w-full border border-primary/30"
+              aria-hidden="true"
+            />
+            <img
+              src={autoraAsset.url}
+              alt="Retrato da neuropsicanalista responsável pelo atendimento individual Autorização Interna"
+              className="aspect-[4/5] w-full object-cover object-center shadow-paper"
+              loading="lazy"
+            />
+            <figcaption className="mt-5 text-[0.7rem] leading-relaxed tracking-[0.18em] text-muted-foreground uppercase">
+              Neuropsicanalista · Autora do livro
+              <br />
+              Autorização Interna
+            </figcaption>
+          </figure>
+        </div>
+        <div className="space-y-6 text-[1.02rem] leading-relaxed text-muted-foreground lg:pt-2">
           <p className="text-foreground">
             Sou Neuropsicanalista, Terapeuta de Mulheres, especialista em Subjetividade Feminina e
             doutoranda em Neuropsicanálise.
