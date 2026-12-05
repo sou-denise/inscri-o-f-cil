@@ -1,3 +1,4 @@
+# Rebuild and publish the static site to the GitHub Pages project URL.
 name: Deploy Autorização Interna to GitHub Pages
 
 on:
